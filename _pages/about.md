@@ -74,8 +74,8 @@ The Efficiency Effect of Earnout Contracts in M&A (with Leonidas G. Barbopoulos 
 Research
 ------
 
-### 1. Digital Capital and Corporate Growth
-My research examines how firms' data assets and artificial intelligence (AI) capital shape corporate investment and growth. By developing firm-level measures of digital capital, I investigate how these intangible resources influence both organic investment and acquisitions, with particular attention to firm size, investment efficiency, and strategic complementarities. This research seeks to understand how emerging digital capabilities reshape firms' growth strategies and resource allocation.
+### 1. Intangible Capital and Corporate Growth
+My research examines how firms' data assets and artificial intelligence (AI) capital shape corporate investment and growth. By developing firm-level measures of digital (Data & AI) capital, I investigate how these intangible resources influence both organic investment and acquisitions, with particular attention to firm size, investment efficiency, and strategic complementarities. This research seeks to understand how emerging digital capabilities reshape firms' growth strategies and resource allocation.
 
 
 [Artificial Intelligence Capital and Complementary Acquisitions](https://drive.google.com/file/d/1eEJXtEjiHfMUT3xGgAdIjF1kTW5GfF1e/view?usp=drive_link){:target="_blank" } (Solo-authored). **Job Market Paper**.
