@@ -539,6 +539,7 @@ Funds and Prizes
 Skills
 ------
 - Programming: Python, R, Stata, EViews, MATLAB
+- AI and Machine Learning: Financial text analysis, BERT/FinBERT, and LLM applications via API
 - Databases: CRSP, Compustat, WRDS, Refinitiv, SEC filings, Wind, Bloomberg
 <!-- - Computer: Proficient in Excel, Word, PowerPoint, Overleaf -->
 <!-- - Language & Certificates: IELTS 7, GMAT 720 (Top 6%), ACCA (9 subjects) -->
