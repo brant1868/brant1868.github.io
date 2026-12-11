@@ -531,6 +531,7 @@ Industry Experience
 
 Funds and Prizes
 ------
+- 2026 NTU Academy of AI for Business and Social Science Research Fund, Nanyang Technological University, SGD1,500
 - 2026 Edinburgh Futures Institute Dissemination Fund, University of Edinburgh, £1,000
 - 2025 The American Finance Association PhD Student Grant, $800
 - 2018 Financial Management Association of Australia (FMAA) Prize for Finance, The University of Melbourne
